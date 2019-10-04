@@ -4,6 +4,11 @@ It exports to a json-based format that closely resembles the structure of the [b
 
 The main goal of this plugin is to have a straightforward and easy-to-use way to export 2D collision shapes for use in GameMaker:Studio.
 
+## World info
+The plugin exports the scene's gravity as found under `Scene` > `Gravity`.
+
+The general simulation parameters found under `Scene` > `Rigid Body World` are also exported. These are: time scale, steps per second and solver iterations.
+
 ## Collision shapes
 ### Mesh
 The mesh is the most versatile collision shape and allows several face loops.
@@ -16,6 +21,10 @@ The requirement for a polygon shape is that it should be convex.
 For a more complex concave shape this can be solved by using `Mesh` > `Clean up` > `Split Concave Faces`This may result in polygon shapes with >8 points.
 The plugin currently doesn't warn for this or prevent it.
 
+![Before Mesh Clean-Up](https://user-images.githubusercontent.com/24955219/66194454-c5d30500-e694-11e9-9e1b-7327e445d1c8.png)
+
+![After Mesh Clean-Up](https://user-images.githubusercontent.com/24955219/66194460-c8cdf580-e694-11e9-9b73-ad4a3ce7c308.png)
+
 ### Convex Hull
 
 
@@ -24,3 +33,8 @@ These all map to a circle shape in 2D.
 
 ### Box
 Corresponds to a box shape in 2D.
+
+![Box Shape](https://user-images.githubusercontent.com/24955219/66194471-cd92a980-e694-11e9-9551-3765f413a540.png)
+
+## Constraints
+To be added
