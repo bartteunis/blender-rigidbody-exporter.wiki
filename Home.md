@@ -1,6 +1,6 @@
 # Blender Rigidbody Exporter
 This plugin exports the rigidbody world from a Blender project.
-It exports to a json-based format that closely resembles the structure of the [bpy API](https://docs.blender.org/api/2.79/).
+It exports to a JSON-based format that closely resembles the structure of the [bpy API](https://docs.blender.org/api/2.79/).
 
 The main goal of this plugin is to have a straightforward and easy-to-use way to export 2D collision shapes for use in GameMaker:Studio.
 
@@ -37,4 +37,10 @@ Corresponds to a box shape in 2D.
 ![Box Shape](https://user-images.githubusercontent.com/24955219/66194471-cd92a980-e694-11e9-9551-3765f413a540.png)
 
 ## Constraints
-To be added
+
+These correspond to joints in GameMaker:Studio.
+
+* Fixed - Not really an equivalent joint in GM (Weld joint?)
+* Hinge/Point - Revolute joint
+* Slider - No equivalent
+* Piston - Prismatic
