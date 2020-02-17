@@ -11,9 +11,11 @@ The general simulation parameters found under `Scene` > `Rigid Body World` are a
 
 ## Collision shapes
 ### Mesh
-The mesh is the most versatile collision shape and allows several face loops.
+The mesh is the most versatile collision shape and allows several face loops in a single mesh instance (great for static scenery/masks).
 
 What actually gets exported in this case are [loop cycles](https://archive.blender.org/wiki/index.php/Dev:Source/Modeling/BMesh/Design/#The_Loop_Cycle:_A_circle_of_face_edges_around_a_polygon.).
+
+Mesh collision shapes are always exported as edge/chain shapes.
 
 #### More complex shapes
 Some models have a very complex shape.
@@ -29,7 +31,7 @@ The plugin currently doesn't warn for this or prevent it.
 The convex hull shape generates a new mesh shape that surrounds the mesh while being convex in shape.
 To achieve this, the plugin first makes a copy of the current mesh and applies the `Vertices`> `Convex Hull` operator on it, then cuts the vertices using `Tools` > `Knife Project` with the `Cut Through` option enabled.
 
-This shape is eventually converted to a mesh shape that gets exported (as a convex polygon fixture with at most 8 vertices).
+This shape is eventually converted to a mesh shape that is exported as a convex polygon fixture with at most 8 vertices.
 
 ### Cone, Cylinder, Capsule, Sphere
 These all map to a circle shape in 2D.
