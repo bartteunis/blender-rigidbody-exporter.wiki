@@ -29,6 +29,8 @@ The plugin currently doesn't warn for this or prevent it.
 The convex hull shape generates a new mesh shape that surrounds the mesh while being convex in shape.
 To achieve this, the plugin first makes a copy of the current mesh and applies the `Vertices`> `Convex Hull` operator on it, then cuts the vertices using `Tools` > `Knife Project` with the `Cut Through` option enabled.
 
+This shape is eventually converted to a mesh shape that gets exported (as a convex polygon fixture with at most 8 vertices).
+
 ### Cone, Cylinder, Capsule, Sphere
 These all map to a circle shape in 2D.
 
