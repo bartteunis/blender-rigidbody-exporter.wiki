@@ -21,7 +21,7 @@ Mesh collision shapes are always exported as edge/chain shapes.
 Some models have a very complex shape.
 The requirement for a polygon shape is that it should be convex.
 For a more complex concave shape this can be solved by using `Mesh` > `Clean up` > `Split Concave Faces`This may result in polygon shapes with >8 points.
-The plugin currently doesn't warn for this or prevent it.
+The plugin shows a warning message when this is the case.
 
 ![Before Mesh Clean-Up](https://user-images.githubusercontent.com/24955219/66194454-c5d30500-e694-11e9-9e1b-7327e445d1c8.png)
 
