@@ -1,8 +1,8 @@
 # Blender Rigidbody Exporter
 This plugin exports the rigidbody world from a Blender project.
-It exports to a JSON-based format that closely resembles the structure of the [bpy API](https://docs.blender.org/api/2.79/).
+It exports to a JSON-based format that closely resembles the structure of the [bpy API](https://docs.blender.org/api/current/index.html).
 
-The main goal of this plugin is to have a straightforward and easy-to-use way to export 2D collision shapes for use in GameMaker:Studio.
+The main goal of this plugin is to have a straightforward and easy-to-use way to export 2D collision shapes for use in [GameMaker:Studio](https://www.yoyogames.com/).
 
 ## World info
 The plugin exports the scene's gravity as found under `Scene` > `Gravity`.
